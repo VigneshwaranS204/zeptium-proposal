@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zeptium Meta ads plan</title>
+<meta name="claude:search" content="A one-page client proposal for running Facebook and Instagram lead ads for an IT services company in Dubai at AED 50 a day. It shows the three starter ads, ad copy, targeting, lead follow-up, expected results, a 14-day rule set and what the client needs to provide. Reads like a marketing plan or ad campaign brief.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: single reading column, numbered sections, one accent (teal) on a cool paper background */
+:root{--bg:#f4f6f8;--surface:#fff;--ink:#14202e;--muted:#566474;--line:#d9e0e7;--accent:#0b6e69;--accent-soft:#dff1ef;--warm:#b4540a;--warm-soft:#fbeadb;--f-display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--f-body:"Source Sans 3","Segoe UI",system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0f1720;--surface:#17212c;--ink:#e8eef4;--muted:#9aa8b6;--line:#2a3745;--accent:#4fd1c5;--accent-soft:#12302f;--warm:#f0a66a;--warm-soft:#3a2615}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0f1720;--surface:#17212c;--ink:#e8eef4;--muted:#9aa8b6;--line:#2a3745;--accent:#4fd1c5;--accent-soft:#12302f;--warm:#f0a66a;--warm-soft:#3a2615}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 var(--f-body)}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance;line-height:1.15;margin:0}
+a{color:var(--accent)}a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="top">
+<style>
+.top{background:var(--surface);border-bottom:1px solid var(--line)}
+.top .in{max-width:880px;margin:0 auto;padding:44px 20px 32px}
+.kicker{font-size:14px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+.top h1{font-size:clamp(30px,5vw,46px);margin-bottom:12px}
+.top .lead{max-width:62ch;color:var(--muted);margin:0 0 24px;font-size:19px}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:0;padding:0;list-style:none}
+.facts li{border-top:3px solid var(--accent);padding-top:8px}
+.facts b{display:block;font:700 26px/1.1 var(--f-display);font-variant-numeric:tabular-nums}
+.facts span{font-size:14px;color:var(--muted)}
+@media (max-width:640px){.facts{grid-template-columns:1fr 1fr}}
+</style>
+<div class="in">
+<p class="kicker">Facebook + Instagram lead ads · Prepared 20 Dec 2026</p>
+<h1>Zeptium Meta ads plan</h1>
+<p class="lead">A small, low-risk start for Zeptium Technologies in Dubai: AED 50 a day, three ads (a video, a carousel and a single image), using the video and carousel Zeptium already has, and a clear 14-day check before any more money is spent.</p>
+<ul class="facts">
+<li><b>AED 50</b><span>a day, about AED 1,500 a month</span></li>
+<li><b>3 ads</b><span>video, carousel, single image</span></li>
+<li><b>8 to 15</b><span>leads a month expected</span></li>
+<li><b>15 min</b><span>to call every lead back</span></li>
+</ul>
+</div>
+</header>
+
+<main>
+<style>
+main{max-width:880px;margin:0 auto;padding:8px 20px 56px}
+section{padding:36px 0 4px}
+section>h2{font-size:clamp(23px,3.4vw,30px);margin-bottom:8px;display:flex;gap:12px;align-items:baseline}
+section>h2 .n{font:700 15px var(--f-body);color:var(--accent);background:var(--accent-soft);border-radius:6px;padding:2px 8px;min-width:30px;text-align:center}
+section p{max-width:68ch;margin:0 0 14px}
+.muted{color:var(--muted)}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--surface);margin:14px 0}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:16px}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);background:var(--bg)}
+tr:last-child td{border-bottom:0}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.total td{font-weight:700;background:var(--bg)}
+.pill{display:inline-block;font-size:13px;font-weight:700;border-radius:99px;padding:1px 9px;background:var(--accent-soft);color:var(--accent)}
+.pill.warm{background:var(--warm-soft);color:var(--warm)}
+ul.tick{padding-left:0;list-style:none;margin:10px 0 16px}
+ul.tick li{position:relative;padding:6px 0 6px 28px;max-width:68ch}
+ul.tick li::before{content:"";position:absolute;left:2px;top:13px;width:10px;height:10px;border-radius:50%;background:var(--accent)}
+.note{border-left:4px solid var(--warm);background:var(--warm-soft);padding:12px 16px;border-radius:0 8px 8px 0;margin:16px 0;max-width:68ch}
+.note p{margin:0}
+</style>
+
+<section id="plan">
+<h2><span class="n">1</span>What we run first</h2>
+<p>All three ads promote Software &amp; Web Development, with one offer: a free website audit. It is the easiest service to sell at a low price and the quickest to close, and Zeptium already has the website video and the "5 Signs" carousel, so all three creatives are ready before launch.</p>
+<p>All three ads go to new business owners in one ad set, and Meta shifts the daily budget towards the ad that performs best. Retargeting is left out for now, because nobody has watched a video or visited from an ad yet.</p>
+<style>
+.split{display:flex;height:38px;border-radius:8px;overflow:hidden;margin:18px 0 6px;font-size:14px;font-weight:700;color:#fff}
+.split div{display:flex;align-items:center;justify-content:center;white-space:nowrap}
+.split .a{flex:17;background:#0b6e69}.split .b{flex:17;background:#2f8f8a}.split .c{flex:16;background:#4b9c97}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--muted);margin:0 0 6px}
+</style>
+<div class="split" role="img" aria-label="Daily budget: carousel about AED 17, video about AED 17, single image about AED 16"><div class="a">AED 17</div><div class="b">AED 17</div><div class="c">AED 16</div></div>
+<div class="legend"><span>Carousel</span><span>Video</span><span>Single image</span><span>Starting split; Meta adjusts it</span></div>
+</section>
+
+<section id="creative">
+<h2><span class="n">2</span>Meta ad creative plan</h2>
+<p>All three creatives are ready, so nothing new needs to be produced until day 14.</p>
+<div class="tw"><table>
+<thead><tr><th>Ad</th><th>Who sees it</th><th>Creative</th><th>Headline</th><th>Format</th><th class="num">AED a day</th></tr></thead>
+<tbody>
+<tr><td><b>1. Carousel</b></td><td>Cold: UAE business owners and managers</td><td>"5 Signs Your Website Is Costing You Customers" (7 slides) <span class="pill">Ready</span></td><td>5 signs your website is costing you customers</td><td>4:5 carousel</td><td class="num">17</td></tr>
+<tr><td><b>2. Video</b></td><td>Cold: same audience</td><td>Website promo video (19 s) <span class="pill">Ready</span></td><td>Your website should sell</td><td>9:16 Reel</td><td class="num">17</td></tr>
+<tr><td><b>3. Single image</b></td><td>Cold: same audience</td><td>Single image ad <span class="pill">Ready</span></td><td>Your website should sell</td><td>4:5 image</td><td class="num">16</td></tr>
+<tr class="total"><td>Total</td><td></td><td></td><td></td><td></td><td class="num">50</td></tr>
+</tbody></table></div>
+<p class="muted">The one test in the first 14 days is format: carousel against video against single image. With about AED 17 a day each, the ads are compared on lead quality and cost per lead at day 14, not on sales.</p>
+
+<h3 style="margin:26px 0 8px;font-size:20px">Ad copy (all three ads)</h3>
+<style>
+.ad{max-width:460px;background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:12px 0}
+.ad .hd{display:flex;gap:10px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.ad .logo{width:34px;height:34px;border-radius:50%;background:var(--accent);color:#fff;font:700 16px/34px var(--f-display);text-align:center}
+.ad .hd small{display:block;color:var(--muted);font-size:13px;line-height:1.2}
+.ad .body{padding:14px 16px}.ad .body p{margin:0 0 10px}
+.ad .ft{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 16px;background:var(--bg);border-top:1px solid var(--line)}
+.ad .ft b{font-size:16px}
+.ad .btn{font-weight:700;font-size:14px;border:1px solid var(--line);background:var(--surface);border-radius:6px;padding:5px 12px;white-space:nowrap}
+.sign{font-size:15px;color:var(--muted)}
+</style>
+<div class="ad">
+<div class="hd"><span class="logo">Z</span><div><b>Zeptium Technologies</b><small>Sponsored</small></div></div>
+<div class="body"><p>A slow, outdated website costs you customers every day. We design and build websites and apps that load fast and convert. Get a free website audit.</p><p class="sign"><b>Zeptium Technologies, Dubai. Your Trusted IT Partner.</b></p></div>
+<div class="ft"><b>Your website should sell</b><span class="btn">Learn more</span></div>
+</div>
+<p class="muted">The video and the single image use the same text and button.</p>
+</section>
+
+<section id="audience">
+<h2><span class="n">3</span>Who sees the ads</h2>
+<ul class="tick">
+<li><b>Where:</b> Dubai first, then Sharjah and Abu Dhabi. Ajman and RAK are added later if lead quality is good.</li>
+<li><b>Who:</b> ages 25 to 55, all genders, English first. Arabic versions of the best ads come in month 2.</li>
+<li><b>Cold audience:</b> Advantage+ audience with suggestions such as job titles (Owner, Managing Director, CEO, IT Manager, Operations Manager, Office Manager) and interests in small business and entrepreneurship. Available options change, so they are confirmed in Ads Manager.</li>
+<li><b>Retargeting:</b> not at the start. It is added once enough people have watched 50% or more of the video, engaged with the Facebook or Instagram page, or visited zeptium.com.</li>
+<li><b>Excluded:</b> existing customers, employees, and anyone who sent a lead form in the last 30 days.</li>
+<li><b>Placements:</b> automatic, with Reels and Stories in 9:16 and feed in 4:5.</li>
+</ul>
+<p class="muted">Lookalike audiences wait until Zeptium has uploaded at least 100 customer or lead contacts.</p>
+</section>
+
+<section id="leads">
+<h2><span class="n">4</span>What happens to a lead</h2>
+<p>A lead is only worth paying for if someone calls back fast. Leads arrive through a Meta Instant Form (the higher-intent type, with a review step) and go straight into a sheet or CRM.</p>
+<p><b>Form fields:</b> name, company, work email, mobile number, service needed, company size (1 to 10, 11 to 50, 51 to 200, 200+), and one question: "What do you need help with?"</p>
+<p><b>Qualified</b> means the company is UAE-based, has 5 or more staff or a clear project, and gives a real phone number. Everything else is marked "nurture".</p>
+<style>
+.steps{counter-reset:s;list-style:none;padding:0;margin:14px 0;display:grid;gap:10px;max-width:68ch}
+.steps li{counter-increment:s;display:flex;gap:14px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 16px}
+.steps li::before{content:counter(s);flex:none;width:26px;height:26px;border-radius:50%;background:var(--accent);color:#fff;font:700 14px/26px var(--f-body);text-align:center}
+</style>
+<ol class="steps">
+<li>Instant WhatsApp or email reply with Zeptium's introduction and the offer.</li>
+<li>Phone call within 15 minutes in working hours, or first thing next morning.</li>
+<li>If there is no answer: WhatsApp on day 1, email on day 3, call on day 7.</li>
+<li>Every booked call is logged with its source: campaign, ad set and ad.</li>
+</ol>
+</section>
+
+<section id="results">
+<h2><span class="n">5</span>What to expect</h2>
+<div class="tw"><table>
+<thead><tr><th>Budget</th><th class="num">Leads a month</th><th class="num">Qualified</th><th class="num">Booked calls</th></tr></thead>
+<tbody><tr><td>AED 1,500 a month (AED 50 a day)</td><td class="num">8 to 15</td><td class="num">2 to 6</td><td class="num">0 to 2</td></tr></tbody></table></div>
+<p>These ranges assume AED 100 to 180 per lead, 30 to 40% of leads qualified, and 25% of qualified leads booking a call. B2B leads cost more than average consumer leads, so the range is set above the general figures.</p>
+<div class="note"><p>This is a learning budget. Ads cost more until mid-January because of the Dubai Shopping Festival, so judge the first 14 days by lead quality and cost per lead, not by sales.</p></div>
+</section>
+
+<section id="rules">
+<h2><span class="n">6</span>The first 14 days, then what next</h2>
+<ul class="tick">
+<li>No edits to the ads for the first 3 to 4 days, so Meta can learn.</li>
+<li>Pause an ad set that has spent AED 500 and still costs more than AED 250 per lead.</li>
+<li>Call every lead within 15 minutes. At this size, one missed lead is a noticeable loss.</li>
+<li>After 14 days, move budget from the weaker ad to the stronger one, and only then add another service.</li>
+</ul>
+<div class="tw"><table>
+<thead><tr><th>Step</th><th>Budget</th><th>What is added</th></tr></thead>
+<tbody>
+<tr><td><b>Now</b></td><td>AED 50 a day (about AED 1,500 a month, about USD 410)</td><td>Software &amp; Web Development, free website audit</td></tr>
+<tr><td><b>Next</b></td><td>AED 100 a day (about AED 3,000 a month, about USD 820)</td><td>Retargeting on the "Design. Build. Grow." brand video (15 s), then Cyber Security Reel ("One phishing email. One day of lost work."), then Managed IT &amp; AMC Reel ("When your IT goes down, who do you call?")</td></tr>
+<tr><td><b>Later</b></td><td>AED 12,000 a month (about AED 400 a day)</td><td>Full plan across more services; 67 to 120 leads and 5 to 12 booked calls a month by month 3</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="tracking">
+<h2><span class="n">7</span>Tracking set up before launch</h2>
+<ul class="tick">
+<li>Meta Business Manager, Facebook Page and Instagram account linked, with Zeptium as owner, and 2-factor authentication on.</li>
+<li>Meta Pixel and Conversions API on zeptium.com, domain verified, events set for Lead, Contact and Schedule.</li>
+<li>UTM tags on every ad link, and the lead sheet or CRM connected so leads arrive in real time.</li>
+<li>WhatsApp Business number linked to the Page.</li>
+</ul>
+<p>The monthly report covers spend, leads, qualified leads, booked calls, cost per call, best ads and next tests. Ads are judged by cost per qualified lead and booked calls, never by cost per lead alone.</p>
+</section>
+
+<section id="need">
+<h2><span class="n">8</span>What we need from Zeptium to start</h2>
+<style>
+.need{list-style:none;padding:0;margin:12px 0;display:grid;gap:8px;max-width:68ch}
+.need li{display:flex;gap:12px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+.need li::before{content:"";flex:none;width:18px;height:18px;margin-top:3px;border:2px solid var(--accent);border-radius:4px}
+</style>
+<ul class="need">
+<li>Go-ahead on AED 50 a day as the starting budget.</li>
+<li>Approval of the free website audit offer.</li>
+<li>Admin access to the Facebook Page, Instagram account and Business Manager, plus a payment method.</li>
+<li>Website access to install the Meta Pixel on zeptium.com.</li>
+<li>One confirmed phone and WhatsApp number for the ads.</li>
+<li>A named person or team to answer leads within 15 minutes.</li>
+<li>Average deal value for Software &amp; Web Development, so return on spend can be calculated.</li>
+<li>Later, a customer and past-lead list (email or phone) for lookalike audiences.</li>
+</ul>
+</section>
+
+<footer>
+<style>
+footer{border-top:1px solid var(--line);margin-top:36px;padding-top:18px;font-size:15px;color:var(--muted);max-width:68ch}
+footer p{margin:0 0 8px}
+</style>
+<p>Planning figures come from public benchmarks and will be replaced by Zeptium's own results after about 3 weeks of data. UAE Facebook CPC averaged about USD 1.08 (about AED 4.0), per <a href="https://www.superads.ai/facebook-ads-costs/cpc-cost-per-click/united-arab-emirates">Superads</a>. Conversion used: AED 3.6725 per USD.</p>
+<p>Ad spend is separate from any agency or creative fees.</p>
+</footer>
+</main>
+</body>
+</html>
